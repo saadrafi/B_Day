@@ -1,0 +1,14 @@
+{
+  "birthday_month": 11,
+  "birthday_day": 10,
+  "birthday_hour": 5,
+  "birthday_minute": 10,
+  "message_title": "🎂 Happy Birthday My Love! 🎉",
+  "message_body": "You are the sunshine in my life!\n\nEvery moment with you is a treasure.\n\nHere's to another amazing year together!\n\nI love you more than words can say! ❤️",
+  "song_path": "C:\\Users\\sadia\\OneDrive\\Documents\\Birthday\\Birthday/birthday_song.mp3",
+  "image_path": "C:\\Users\\sadia\\OneDrive\\Documents\\Birthday\\Birthday/birthday_image.jpg",
+  "triggered_date": null,
+  "check_interval": 60,
+  "animation_enabled": true,
+  "confetti_enabled": true
+}

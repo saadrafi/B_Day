@@ -1,0 +1,5 @@
+pygame>=2.6.0
+Pillow>=10.4.0
+pywin32>=307; sys_platform == 'win32'
+winshell>=0.6; sys_platform == 'win32'
+pyinstaller>=6.11.0
